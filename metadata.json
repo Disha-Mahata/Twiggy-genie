@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Your Food. Your Rules. Your AI. Natural-language food ordering with live MCP server, safety guardrails, smart comparison, and real-time tracking.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
